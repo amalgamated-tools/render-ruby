@@ -1,0 +1,31 @@
+PATH
+  remote: .
+  specs:
+    render_api (0.1.0)
+      typhoeus (~> 1.0, >= 1.0.1)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    ethon (0.19.2)
+      ffi (>= 1.15.0)
+      logger
+    ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
+    logger (1.7.0)
+    minitest (5.27.0)
+    rake (13.4.2)
+    typhoeus (1.8.0)
+      ethon (>= 0.19.2, < 0.20.0)
+
+PLATFORMS
+  arm64-darwin-23
+  x86_64-linux
+
+DEPENDENCIES
+  minitest (~> 5.25)
+  rake (~> 13.0)
+  render_api!
+
+BUNDLED WITH
+   2.4.19

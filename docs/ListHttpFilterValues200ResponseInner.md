@@ -1,0 +1,20 @@
+# RenderAPI::ListHttpFilterValues200ResponseInner
+
+## Properties
+
+| Name | Type | Description | Notes |
+| ---- | ---- | ----------- | ----- |
+| **filter** | **String** |  | [optional] |
+| **values** | **Array&lt;String&gt;** |  | [optional] |
+
+## Example
+
+```ruby
+require 'render_api'
+
+instance = RenderAPI::ListHttpFilterValues200ResponseInner.new(
+  filter: null,
+  values: null
+)
+```
+
