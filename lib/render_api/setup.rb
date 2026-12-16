@@ -2,6 +2,8 @@
 
 # Hand-written; not touched by Scripts/generate-api.sh.
 
+require 'uri'
+
 module RenderAPI
   # Returns an ApiClient that sends +api_key+ as a bearer token. Each call gets its own
   # Configuration, so two clients with different keys don't share state, and the generated
