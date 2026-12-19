@@ -740,7 +740,7 @@ module RenderAPI
     end
 
     # Update environment
-    # Update the details of the environment with the provided ID.
+    # Update the details of the environment with the provided ID.  Enabling environment protection or network isolation requires Pro or higher (Professional or higher on legacy pricing). Requests that fail this plan check return `403`. 
     # @param environment_id [String] 
     # @param environment_patch_input [EnvironmentPATCHInput] 
     # @param [Hash] opts the optional parameters
@@ -751,7 +751,7 @@ module RenderAPI
     end
 
     # Update environment
-    # Update the details of the environment with the provided ID.
+    # Update the details of the environment with the provided ID.  Enabling environment protection or network isolation requires Pro or higher (Professional or higher on legacy pricing). Requests that fail this plan check return &#x60;403&#x60;. 
     # @param environment_id [String] 
     # @param environment_patch_input [EnvironmentPATCHInput] 
     # @param [Hash] opts the optional parameters

@@ -22,6 +22,7 @@ module RenderAPI
 
     attr_accessor :protected_status
 
+    # IP allow list for this environment. Available to Enterprise and Scale workspaces.
     attr_accessor :ip_allow_list
 
     class EnumAttributeValidator
