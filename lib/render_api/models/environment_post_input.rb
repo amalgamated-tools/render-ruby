@@ -24,6 +24,7 @@ module RenderAPI
     # Indicates whether network connections across environments are allowed.
     attr_accessor :network_isolation_enabled
 
+    # IP allow list for this environment. Available to Enterprise and Scale workspaces.
     attr_accessor :ip_allow_list
 
     class EnumAttributeValidator
