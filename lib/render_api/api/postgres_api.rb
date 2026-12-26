@@ -155,10 +155,10 @@ module RenderAPI
     # @param postgres_id [String] 
     # @param create_postgres_user_request [CreatePostgresUserRequest] 
     # @param [Hash] opts the optional parameters
-    # @return [nil]
+    # @return [Object]
     def create_postgres_user(postgres_id, create_postgres_user_request, opts = {})
-      create_postgres_user_with_http_info(postgres_id, create_postgres_user_request, opts)
-      nil
+      data, _status_code, _headers = create_postgres_user_with_http_info(postgres_id, create_postgres_user_request, opts)
+      data
     end
 
     # Create PostgreSQL User
@@ -166,7 +166,7 @@ module RenderAPI
     # @param postgres_id [String] 
     # @param create_postgres_user_request [CreatePostgresUserRequest] 
     # @param [Hash] opts the optional parameters
-    # @return [Array<(nil, Integer, Hash)>] nil, response status code and response headers
+    # @return [Array<(Object, Integer, Hash)>] Object data, response status code and response headers
     def create_postgres_user_with_http_info(postgres_id, create_postgres_user_request, opts = {})
       if @api_client.config.debugging
         @api_client.config.logger.debug 'Calling API: PostgresApi.create_postgres_user ...'
@@ -202,7 +202,7 @@ module RenderAPI
       post_body = opts[:debug_body] || @api_client.object_to_http_body(create_postgres_user_request)
 
       # return_type
-      return_type = opts[:debug_return_type]
+      return_type = opts[:debug_return_type] || 'Object'
 
       # auth_names
       auth_names = opts[:debug_auth_names] || ['BearerAuth']

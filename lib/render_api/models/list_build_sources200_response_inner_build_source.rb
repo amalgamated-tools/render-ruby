@@ -33,7 +33,7 @@ module RenderAPI
 
     attr_accessor :updated_at
 
-    # Services currently linked to this build source.
+    # Services currently linked to this build source, leaving out PR previews.
     attr_accessor :service_links
 
     # Attribute mapping from ruby-style variable name to JSON key.
