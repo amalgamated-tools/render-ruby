@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::EnvGroupLink.new(
-  id: null,
-  name: null,
-  type: null
+  id: nil,
+  name: nil,
+  type: nil
 )
 ```
 

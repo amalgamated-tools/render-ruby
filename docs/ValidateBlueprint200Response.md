@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ValidateBlueprint200Response.new(
-  valid: null,
-  errors: null,
-  plan: null
+  valid: nil,
+  errors: nil,
+  plan: nil
 )
 ```
 

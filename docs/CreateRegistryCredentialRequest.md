@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::CreateRegistryCredentialRequest.new(
-  registry: null,
-  name: null,
-  username: null,
-  auth_token: null,
-  owner_id: null
+  registry: nil,
+  name: nil,
+  username: nil,
+  auth_token: nil,
+  owner_id: nil
 )
 ```
 

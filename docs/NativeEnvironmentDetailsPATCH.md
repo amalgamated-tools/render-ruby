@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::NativeEnvironmentDetailsPATCH.new(
-  build_command: null,
-  start_command: null
+  build_command: nil,
+  start_command: nil
 )
 ```
 

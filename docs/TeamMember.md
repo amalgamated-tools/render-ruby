@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::TeamMember.new(
-  user_id: null,
-  name: null,
-  email: null,
-  status: null,
-  role: null,
-  mfa_enabled: null
+  user_id: nil,
+  name: nil,
+  email: nil,
+  status: nil,
+  role: nil,
+  mfa_enabled: nil
 )
 ```
 

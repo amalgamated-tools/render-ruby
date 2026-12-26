@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::AutoscaleServiceRequest.new(
-  enabled: null,
-  min: null,
-  max: null,
-  criteria: null
+  enabled: nil,
+  min: nil,
+  max: nil,
+  criteria: nil
 )
 ```
 

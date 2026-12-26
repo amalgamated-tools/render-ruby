@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::SnapshotRestorePOST.new(
-  snapshot_key: null,
-  instance_id: null
+  snapshot_key: nil,
+  instance_id: nil
 )
 ```
 

@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::PreviewInput.new(
-  image_path: docker.io/library/nginx:latest,
-  name: preview,
-  plan: null
+  image_path: 'docker.io/library/nginx:latest',
+  name: 'preview',
+  plan: nil
 )
 ```
 

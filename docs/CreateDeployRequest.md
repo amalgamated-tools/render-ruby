@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::CreateDeployRequest.new(
-  build_id: null,
-  clear_cache: null,
-  commit_id: null,
-  image_url: null,
-  deploy_mode: null
+  build_id: nil,
+  clear_cache: nil,
+  commit_id: nil,
+  image_url: nil,
+  deploy_mode: nil
 )
 ```
 

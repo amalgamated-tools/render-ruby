@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::EnvVar.new(
-  key: null,
-  value: null
+  key: nil,
+  value: nil
 )
 ```
 

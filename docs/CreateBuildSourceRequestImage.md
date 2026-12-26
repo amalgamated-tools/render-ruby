@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::CreateBuildSourceRequestImage.new(
-  owner_id: null,
-  registry_credential_id: null,
-  image_url: null
+  owner_id: nil,
+  registry_credential_id: nil,
+  image_url: nil
 )
 ```
 

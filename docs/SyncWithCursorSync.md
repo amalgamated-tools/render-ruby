@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::SyncWithCursorSync.new(
-  id: exe-cph1rs3idesc73a2b2mg,
-  commit: null,
-  started_at: null,
-  completed_at: null,
-  state: null
+  id: 'exe-cph1rs3idesc73a2b2mg',
+  commit: nil,
+  started_at: nil,
+  completed_at: nil,
+  state: nil
 )
 ```
 

@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateWorkflowRequestBuildConfig.new(
-  branch: null,
-  build_command: null,
-  repo: null,
-  root_dir: null,
-  runtime: null
+  branch: nil,
+  build_command: nil,
+  repo: nil,
+  root_dir: nil,
+  runtime: nil
 )
 ```
 

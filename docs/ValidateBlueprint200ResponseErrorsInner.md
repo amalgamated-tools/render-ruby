@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ValidateBlueprint200ResponseErrorsInner.new(
-  path: null,
-  error: null,
-  line: null,
-  column: null
+  path: nil,
+  error: nil,
+  line: nil,
+  column: nil
 )
 ```
 

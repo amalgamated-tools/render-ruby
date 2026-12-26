@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::WorkflowVersionWithCursor.new(
-  workflow_version: null,
-  cursor: null
+  workflow_version: nil,
+  cursor: nil
 )
 ```
 

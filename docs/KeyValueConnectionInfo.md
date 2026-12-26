@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::KeyValueConnectionInfo.new(
-  internal_connection_string: null,
-  external_connection_string: null,
-  cli_command: null
+  internal_connection_string: nil,
+  external_connection_string: nil,
+  cli_command: nil
 )
 ```
 

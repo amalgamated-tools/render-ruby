@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateMaintenanceRequest.new(
-  scheduled_at: null
+  scheduled_at: nil
 )
 ```
 

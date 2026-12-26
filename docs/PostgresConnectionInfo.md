@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::PostgresConnectionInfo.new(
-  password: null,
-  internal_connection_string: null,
-  external_connection_string: null,
-  internal_connection_pool_string: null,
-  external_connection_pool_string: null,
-  psql_command: null
+  password: nil,
+  internal_connection_string: nil,
+  external_connection_string: nil,
+  internal_connection_pool_string: nil,
+  external_connection_pool_string: nil,
+  psql_command: nil
 )
 ```
 

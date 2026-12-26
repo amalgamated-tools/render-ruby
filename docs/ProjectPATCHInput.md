@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::ProjectPATCHInput.new(
-  name: null
+  name: nil
 )
 ```
 

@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::SyncWithCursorSyncCommit.new(
-  id: null
+  id: nil
 )
 ```
 

@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateWorkflowRequest.new(
-  name: null,
-  build_config: null,
-  run_command: null,
-  auto_deploy_trigger: null
+  name: nil,
+  build_config: nil,
+  run_command: nil,
+  auto_deploy_trigger: nil
 )
 ```
 

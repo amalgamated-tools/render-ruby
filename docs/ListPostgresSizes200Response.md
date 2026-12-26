@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresSizes200Response.new(
-  sizes: null
+  sizes: nil
 )
 ```
 

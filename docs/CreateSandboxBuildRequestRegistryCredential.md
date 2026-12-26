@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxBuildRequestRegistryCredential.new(
-  username: null,
-  password: null
+  username: nil,
+  password: nil
 )
 ```
 

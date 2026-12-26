@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::PatchOwnerNotificationSettingsRequest.new(
-  email_enabled: null,
-  preview_notifications_enabled: null,
-  notifications_to_send: null
+  email_enabled: nil,
+  preview_notifications_enabled: nil,
+  notifications_to_send: nil
 )
 ```
 

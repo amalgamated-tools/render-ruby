@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::OwnerWithCursor.new(
-  owner: null,
-  cursor: null
+  owner: nil,
+  cursor: nil
 )
 ```
 

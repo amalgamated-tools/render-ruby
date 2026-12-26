@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxBuildRequest.new(
-  name: null,
-  source_image: python:3.13,
-  registry_credential: null
+  name: nil,
+  source_image: 'python:3.13',
+  registry_credential: nil
 )
 ```
 

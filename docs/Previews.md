@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::Previews.new(
-  generation: null
+  generation: nil
 )
 ```
 

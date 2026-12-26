@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::RoutePatch.new(
-  priority: null
+  priority: nil
 )
 ```
 

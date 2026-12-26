@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::GetFlowRun200ResponseAttemptsInner.new(
-  attempt: null,
-  status: null,
-  started_at: null,
-  completed_at: null,
-  error: null
+  attempt: nil,
+  status: nil,
+  started_at: nil,
+  completed_at: nil,
+  error: nil
 )
 ```
 

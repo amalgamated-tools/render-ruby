@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ServiceInstance.new(
-  id: null,
-  created_at: null,
-  status: RUNNING,
-  ready: null
+  id: nil,
+  created_at: nil,
+  status: 'RUNNING',
+  ready: nil
 )
 ```
 

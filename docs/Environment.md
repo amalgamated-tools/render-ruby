@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::Environment.new(
-  id: null,
-  name: null,
-  project_id: null,
-  databases_ids: null,
-  ip_allow_list: null,
-  redis_ids: null,
-  service_ids: null,
-  env_group_ids: null,
-  protected_status: null,
-  network_isolation_enabled: null
+  id: nil,
+  name: nil,
+  project_id: nil,
+  databases_ids: nil,
+  ip_allow_list: nil,
+  redis_ids: nil,
+  service_ids: nil,
+  env_group_ids: nil,
+  protected_status: nil,
+  network_isolation_enabled: nil
 )
 ```
 

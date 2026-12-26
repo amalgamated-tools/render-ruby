@@ -20,15 +20,15 @@
 require 'render_api'
 
 instance = RenderAPI::ListBuildSources200ResponseInnerBuildSource.new(
-  id: null,
-  name: null,
-  owner_id: null,
-  project_id: null,
-  git: null,
-  image: null,
-  created_at: null,
-  updated_at: null,
-  service_links: null
+  id: nil,
+  name: nil,
+  owner_id: nil,
+  project_id: nil,
+  git: nil,
+  image: nil,
+  created_at: nil,
+  updated_at: nil,
+  service_links: nil
 )
 ```
 

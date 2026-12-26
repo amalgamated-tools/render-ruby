@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::RegistryCredentialSummary.new(
-  id: null,
-  name: null
+  id: nil,
+  name: nil
 )
 ```
 

@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::TriggerBuildSourceBuildRequest.new(
-  clear_cache: null,
-  commit_id: null,
-  deploy: null
+  clear_cache: nil,
+  commit_id: nil,
+  deploy: nil
 )
 ```
 

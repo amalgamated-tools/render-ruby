@@ -19,14 +19,14 @@
 require 'render_api'
 
 instance = RenderAPI::StaticSiteDetailsPOST.new(
-  build_command: null,
-  headers: null,
-  publish_path: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  routes: null,
-  render_subdomain_policy: null,
-  ip_allow_list: null
+  build_command: nil,
+  headers: nil,
+  publish_path: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  routes: nil,
+  render_subdomain_policy: nil,
+  ip_allow_list: nil
 )
 ```
 

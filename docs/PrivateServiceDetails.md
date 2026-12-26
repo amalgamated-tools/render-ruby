@@ -27,22 +27,22 @@
 require 'render_api'
 
 instance = RenderAPI::PrivateServiceDetails.new(
-  autoscaling: null,
-  disk: null,
-  env: null,
-  env_specific_details: null,
-  num_instances: null,
-  open_ports: null,
-  parent_server: null,
-  plan: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  region: null,
-  runtime: null,
-  ssh_address: null,
-  url: null,
-  build_plan: null,
-  max_shutdown_delay_seconds: null
+  autoscaling: nil,
+  disk: nil,
+  env: nil,
+  env_specific_details: nil,
+  num_instances: nil,
+  open_ports: nil,
+  parent_server: nil,
+  plan: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  region: nil,
+  runtime: nil,
+  ssh_address: nil,
+  url: nil,
+  build_plan: nil,
+  max_shutdown_delay_seconds: nil
 )
 ```
 

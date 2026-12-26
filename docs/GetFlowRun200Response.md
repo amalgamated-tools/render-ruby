@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::GetFlowRun200Response.new(
-  id: frn-d0hp8fs9c44c73a6f1qg,
-  flow_id: flw-d0hp8fs9c44c73a6f1qg,
-  status: null,
-  started_at: null,
-  completed_at: null,
-  input: null,
-  results: null,
-  error: null,
-  error_details: null,
-  attempts: null
+  id: 'frn-d0hp8fs9c44c73a6f1qg',
+  flow_id: 'flw-d0hp8fs9c44c73a6f1qg',
+  status: nil,
+  started_at: nil,
+  completed_at: nil,
+  input: nil,
+  results: nil,
+  error: nil,
+  error_details: nil,
+  attempts: nil
 )
 ```
 

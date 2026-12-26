@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::ListBuildSources200ResponseInner.new(
-  build_source: null,
-  cursor: null
+  build_source: nil,
+  cursor: nil
 )
 ```
 

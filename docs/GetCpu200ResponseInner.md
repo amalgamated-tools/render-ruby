@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::GetCpu200ResponseInner.new(
-  labels: null,
-  values: null,
-  unit: GB
+  labels: nil,
+  values: nil,
+  unit: 'GB'
 )
 ```
 

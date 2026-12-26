@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::CustomDomainWithCursor.new(
-  custom_domain: null,
-  cursor: null
+  custom_domain: nil,
+  cursor: nil
 )
 ```
 

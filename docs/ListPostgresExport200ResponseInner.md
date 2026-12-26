@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresExport200ResponseInner.new(
-  id: null,
-  created_at: null,
-  url: null
+  id: nil,
+  created_at: nil,
+  url: nil
 )
 ```
 

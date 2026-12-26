@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::ServicePATCH.new(
-  build_source_id: null,
-  auto_deploy: null,
-  auto_deploy_trigger: null,
-  repo: null,
-  branch: null,
-  image: null,
-  name: null,
-  build_filter: null,
-  root_dir: null,
-  service_details: null
+  build_source_id: nil,
+  auto_deploy: nil,
+  auto_deploy_trigger: nil,
+  repo: nil,
+  branch: nil,
+  image: nil,
+  name: nil,
+  build_filter: nil,
+  root_dir: nil,
+  service_details: nil
 )
 ```
 

@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxGroupRequest.new(
-  owner_id: tea-cph1rs3idesc73a2b2mg,
-  name: CI agents,
-  region: oregon,
-  environment_id: evm-cph1rs3idesc73a2b2mg
+  owner_id: 'tea-cph1rs3idesc73a2b2mg',
+  name: 'CI agents',
+  region: 'oregon',
+  environment_id: 'evm-cph1rs3idesc73a2b2mg'
 )
 ```
 

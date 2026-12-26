@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxBuild201ResponseSource.new(
-  repository: docker.io/library,
-  image: python,
-  reference: 3.13
+  repository: 'docker.io/library',
+  image: 'python',
+  reference: '3.13'
 )
 ```
 

@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresTopQueries200Response.new(
-  top_queries: null
+  top_queries: nil
 )
 ```
 

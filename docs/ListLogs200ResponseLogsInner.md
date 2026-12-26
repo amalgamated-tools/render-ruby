@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ListLogs200ResponseLogsInner.new(
-  id: null,
-  message: null,
-  timestamp: null,
-  labels: null
+  id: nil,
+  message: nil,
+  timestamp: nil,
+  labels: nil
 )
 ```
 

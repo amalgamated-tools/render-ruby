@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::TriggerBuildSourceBuildRequestDeploy.new(
-  service_scope: null,
-  service_ids: null
+  service_scope: nil,
+  service_ids: nil
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::CidrBlockAndDescription.new(
-  cidr_block: null,
-  description: null
+  cidr_block: nil,
+  description: nil
 )
 ```
 

@@ -22,17 +22,17 @@
 require 'render_api'
 
 instance = RenderAPI::PostgresPATCHInput.new(
-  password_encryption: null,
-  name: null,
-  plan: null,
-  disk_size_gb: null,
-  enable_disk_autoscaling: null,
-  connection_pool: null,
-  enable_high_availability: null,
-  datadog_api_key: null,
-  datadog_site: US1,
-  ip_allow_list: null,
-  read_replicas: null
+  password_encryption: nil,
+  name: nil,
+  plan: nil,
+  disk_size_gb: nil,
+  enable_disk_autoscaling: nil,
+  connection_pool: nil,
+  enable_high_availability: nil,
+  datadog_api_key: nil,
+  datadog_site: 'US1',
+  ip_allow_list: nil,
+  read_replicas: nil
 )
 ```
 

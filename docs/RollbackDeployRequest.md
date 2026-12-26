@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::RollbackDeployRequest.new(
-  deploy_id: null
+  deploy_id: nil
 )
 ```
 

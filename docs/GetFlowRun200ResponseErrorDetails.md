@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::GetFlowRun200ResponseErrorDetails.new(
-  code: null,
-  message: null,
-  seq: null,
-  sub_key: null,
-  flow_attempt: null,
-  kind: null,
-  expected: null,
-  actual: null,
-  limit: null,
-  value: null
+  code: nil,
+  message: nil,
+  seq: nil,
+  sub_key: nil,
+  flow_attempt: nil,
+  kind: nil,
+  expected: nil,
+  actual: nil,
+  limit: nil,
+  value: nil
 )
 ```
 

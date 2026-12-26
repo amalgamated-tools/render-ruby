@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ListResourceLogStreams200ResponseInner.new(
-  resource_id: null,
-  endpoint: null,
-  setting: null
+  resource_id: nil,
+  endpoint: nil,
+  setting: nil
 )
 ```
 

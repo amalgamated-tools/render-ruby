@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::CreateWebhook201Response.new(
-  id: whk-d04m9b1r0fns73ckp94f,
-  url: null,
-  name: null,
-  secret: null,
-  enabled: null,
-  event_filter: null
+  id: 'whk-d04m9b1r0fns73ckp94f',
+  url: nil,
+  name: nil,
+  secret: nil,
+  enabled: nil,
+  event_filter: nil
 )
 ```
 

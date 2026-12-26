@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ListLogs200Response.new(
-  has_more: null,
-  next_start_time: 2021-07-15T07:20:05.777035-07:00,
-  next_end_time: 2021-07-15T07:20:05.777035-07:00,
-  logs: null
+  has_more: nil,
+  next_start_time: Time.parse('2021-07-15T07:20:05.777035-07:00'),
+  next_end_time: Time.parse('2021-07-15T07:20:05.777035-07:00'),
+  logs: nil
 )
 ```
 

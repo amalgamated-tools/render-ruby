@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::RecoverPostgresRequest.new(
-  restore_name: null,
-  restore_time: null,
-  datadog_api_key: null,
-  datadog_site: null,
-  plan: null,
-  environment_id: null
+  restore_name: nil,
+  restore_time: nil,
+  datadog_api_key: nil,
+  datadog_site: nil,
+  plan: nil,
+  environment_id: nil
 )
 ```
 

@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::DedicatedIPPATCH.new(
-  name: null,
-  description: null,
-  environment_ids: null
+  name: nil,
+  description: nil,
+  environment_ids: nil
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::PostgresWithCursor.new(
-  postgres: null,
-  cursor: null
+  postgres: nil,
+  cursor: nil
 )
 ```
 

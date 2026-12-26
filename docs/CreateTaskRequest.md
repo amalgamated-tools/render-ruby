@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::CreateTaskRequest.new(
-  task: my-workflow-slug/my-task, my-workflow-slug/my-task:SHA123,
-  input: null,
-  idempotency_key: 6b2f1f7a-6a0e-4f6f-9d1a-2b1d0d5f6c11
+  task: 'my-workflow-slug/my-task, my-workflow-slug/my-task:SHA123',
+  input: nil,
+  idempotency_key: '6b2f1f7a-6a0e-4f6f-9d1a-2b1d0d5f6c11'
 )
 ```
 

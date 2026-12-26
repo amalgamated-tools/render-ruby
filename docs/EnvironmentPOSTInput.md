@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::EnvironmentPOSTInput.new(
-  name: null,
-  project_id: null,
-  protected_status: null,
-  network_isolation_enabled: null,
-  ip_allow_list: null
+  name: nil,
+  project_id: nil,
+  protected_status: nil,
+  network_isolation_enabled: nil,
+  ip_allow_list: nil
 )
 ```
 

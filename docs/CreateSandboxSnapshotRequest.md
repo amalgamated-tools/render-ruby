@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxSnapshotRequest.new(
-  kind: null,
-  name: gold,
-  ttl_seconds: null,
-  expires_at: null
+  kind: nil,
+  name: 'gold',
+  ttl_seconds: nil,
+  expires_at: nil
 )
 ```
 

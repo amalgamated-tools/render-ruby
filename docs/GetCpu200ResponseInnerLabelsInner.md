@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::GetCpu200ResponseInnerLabelsInner.new(
-  field: service,
-  value: srv-xxxxx
+  field: 'service',
+  value: 'srv-xxxxx'
 )
 ```
 

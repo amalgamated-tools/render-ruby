@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::NativeEnvironmentDetails.new(
-  build_command: null,
-  start_command: null,
-  pre_deploy_command: null
+  build_command: nil,
+  start_command: nil,
+  pre_deploy_command: nil
 )
 ```
 

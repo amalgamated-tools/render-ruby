@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::TriggerBuildSourceBuild201ResponseAllOfSkippedServicesInner.new(
-  service_id: null,
-  reason: null
+  service_id: nil,
+  reason: nil
 )
 ```
 

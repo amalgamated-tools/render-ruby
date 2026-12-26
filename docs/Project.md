@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::Project.new(
-  id: null,
-  created_at: null,
-  updated_at: null,
-  name: null,
-  owner: null,
-  environment_ids: null
+  id: nil,
+  created_at: nil,
+  updated_at: nil,
+  name: nil,
+  owner: nil,
+  environment_ids: nil
 )
 ```
 

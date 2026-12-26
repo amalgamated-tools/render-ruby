@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::TaskRunWithCursorTaskRunAttemptsInner.new(
-  task_run_id: null,
-  attempt: null,
-  status: null,
-  enqueued_at: null,
-  started_at: null,
-  completed_at: null
+  task_run_id: nil,
+  attempt: nil,
+  status: nil,
+  enqueued_at: nil,
+  started_at: nil,
+  completed_at: nil
 )
 ```
 

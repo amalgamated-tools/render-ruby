@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ExposeSandboxPort409ResponseAnyOf.new(
-  message: null,
-  code: null,
-  limit: null,
-  usage: null
+  message: nil,
+  code: nil,
+  limit: nil,
+  usage: nil
 )
 ```
 

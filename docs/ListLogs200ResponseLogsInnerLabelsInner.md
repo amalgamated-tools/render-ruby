@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::ListLogs200ResponseLogsInnerLabelsInner.new(
-  name: null,
-  value: null
+  name: nil,
+  value: nil
 )
 ```
 

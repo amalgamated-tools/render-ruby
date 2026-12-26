@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateSandboxGroupCredentialRequest.new(
-  value: null,
-  domain: null,
-  enabled: null,
-  methods: null,
-  paths: null,
-  injection: null
+  value: nil,
+  domain: nil,
+  enabled: nil,
+  methods: nil,
+  paths: nil,
+  injection: nil
 )
 ```
 

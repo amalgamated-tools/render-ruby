@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::ServiceAndDeploy.new(
-  service: null,
-  deploy_id: null
+  service: nil,
+  deploy_id: nil
 )
 ```
 

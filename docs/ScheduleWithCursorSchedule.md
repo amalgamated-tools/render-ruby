@@ -23,18 +23,18 @@
 require 'render_api'
 
 instance = RenderAPI::ScheduleWithCursorSchedule.new(
-  id: sch-d0hp8fs9c44c73a6f1qg,
-  workflow_id: wfl-d0hp8fs9c44c73a6f1qg,
-  task_name: nightly-ingest,
-  name: Nightly ingest,
-  description: null,
-  cron_expression: 23 1 * * *,
-  input: null,
-  next_run_at: null,
-  last_dispatch_error: null,
-  last_dispatch_error_at: null,
-  created_at: null,
-  updated_at: null
+  id: 'sch-d0hp8fs9c44c73a6f1qg',
+  workflow_id: 'wfl-d0hp8fs9c44c73a6f1qg',
+  task_name: 'nightly-ingest',
+  name: 'Nightly ingest',
+  description: nil,
+  cron_expression: '23 1 * * *',
+  input: nil,
+  next_run_at: nil,
+  last_dispatch_error: nil,
+  last_dispatch_error_at: nil,
+  created_at: nil,
+  updated_at: nil
 )
 ```
 

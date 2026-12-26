@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxRequestExposedPortsInner.new(
-  protocol: null,
-  port: null
+  protocol: nil,
+  port: nil
 )
 ```
 

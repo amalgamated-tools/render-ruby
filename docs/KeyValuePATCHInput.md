@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::KeyValuePATCHInput.new(
-  name: null,
-  plan: null,
-  maxmemory_policy: null,
-  persistence_mode: null,
-  ip_allow_list: null
+  name: nil,
+  plan: nil,
+  maxmemory_policy: nil,
+  persistence_mode: nil,
+  ip_allow_list: nil
 )
 ```
 

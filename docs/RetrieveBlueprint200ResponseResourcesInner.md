@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::RetrieveBlueprint200ResponseResourcesInner.new(
-  id: null,
-  name: null,
-  type: null
+  id: nil,
+  name: nil,
+  type: nil
 )
 ```
 

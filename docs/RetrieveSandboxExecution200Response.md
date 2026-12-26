@@ -20,14 +20,14 @@
 require 'render_api'
 
 instance = RenderAPI::RetrieveSandboxExecution200Response.new(
-  id: exe-cph1rs3idesc73a2b2mg,
-  sandbox_id: sbx-1cd4gcph1rs3idesc73a2b2mg,
-  type: null,
-  operation: null,
-  command: null,
-  user_id: usr-cph1rs3idesc73a2b2mg,
-  started_at: 2026-08-01T10:00Z,
-  stopped_at: 2026-08-01T10:05Z,
+  id: 'exe-cph1rs3idesc73a2b2mg',
+  sandbox_id: 'sbx-1cd4gcph1rs3idesc73a2b2mg',
+  type: nil,
+  operation: nil,
+  command: nil,
+  user_id: 'usr-cph1rs3idesc73a2b2mg',
+  started_at: Time.parse('2026-08-01T10:00Z'),
+  stopped_at: Time.parse('2026-08-01T10:05Z'),
   exit_code: 0
 )
 ```

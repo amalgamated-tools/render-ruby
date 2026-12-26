@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::User.new(
-  id: null,
-  email: null,
-  name: null
+  id: nil,
+  email: nil,
+  name: nil
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::RetrievePostgresRecoveryInfo200Response.new(
-  recovery_status: null,
-  starts_at: null
+  recovery_status: nil,
+  starts_at: nil
 )
 ```
 

@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateRegistryCredentialRequest.new(
-  registry: null,
-  name: null,
-  username: null,
-  auth_token: null
+  registry: nil,
+  name: nil,
+  username: nil,
+  auth_token: nil
 )
 ```
 

@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ServiceDisk.new(
-  name: null,
-  mount_path: null,
-  size_gb: null
+  name: nil,
+  mount_path: nil,
+  size_gb: nil
 )
 ```
 

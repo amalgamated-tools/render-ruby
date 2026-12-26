@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::AuditLogActor.new(
-  type: user,
-  email: user@example.com,
-  id: usr-123456789
+  type: 'user',
+  email: 'user@example.com',
+  id: 'usr-123456789'
 )
 ```
 

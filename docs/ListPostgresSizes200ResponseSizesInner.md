@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresSizes200ResponseSizesInner.new(
-  database: null,
-  schema: null,
-  table: null,
-  index: null,
-  bytes: null
+  database: nil,
+  schema: nil,
+  table: nil,
+  index: nil,
+  bytes: nil
 )
 ```
 

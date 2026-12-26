@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateBuildSourceRequest.new(
-  name: null,
-  git: null,
-  image: null
+  name: nil,
+  git: nil,
+  image: nil
 )
 ```
 

@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::ValidateBlueprint200ResponsePlan.new(
-  services: null,
-  databases: null,
-  key_value: null,
-  env_groups: null,
-  workflows: null,
-  total_actions: null
+  services: nil,
+  databases: nil,
+  key_value: nil,
+  env_groups: nil,
+  workflows: nil,
+  total_actions: nil
 )
 ```
 

@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::Header.new(
-  id: null,
-  path: null,
-  name: null,
-  value: null
+  id: nil,
+  path: nil,
+  name: nil,
+  value: nil
 )
 ```
 

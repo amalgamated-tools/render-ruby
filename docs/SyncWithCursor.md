@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::SyncWithCursor.new(
-  sync: null,
-  cursor: null
+  sync: nil,
+  cursor: nil
 )
 ```
 

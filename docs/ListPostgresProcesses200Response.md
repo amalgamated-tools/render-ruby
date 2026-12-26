@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresProcesses200Response.new(
-  processes: null
+  processes: nil
 )
 ```
 

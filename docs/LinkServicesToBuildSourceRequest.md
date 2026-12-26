@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::LinkServicesToBuildSourceRequest.new(
-  service_ids: null,
-  deploy: null
+  service_ids: nil,
+  deploy: nil
 )
 ```
 

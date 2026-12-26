@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateWebhookRequest.new(
-  name: null,
-  url: null,
-  enabled: null,
-  event_filter: null
+  name: nil,
+  url: nil,
+  enabled: nil,
+  event_filter: nil
 )
 ```
 

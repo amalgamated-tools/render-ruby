@@ -18,13 +18,13 @@
 require 'render_api'
 
 instance = RenderAPI::CreateWorkflowRequest.new(
-  name: null,
-  owner_id: null,
-  build_config: null,
-  run_command: null,
-  region: null,
-  auto_deploy_trigger: null,
-  env_vars: null
+  name: nil,
+  owner_id: nil,
+  build_config: nil,
+  run_command: nil,
+  region: nil,
+  auto_deploy_trigger: nil,
+  env_vars: nil
 )
 ```
 

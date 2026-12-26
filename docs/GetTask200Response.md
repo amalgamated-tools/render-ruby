@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::GetTask200Response.new(
-  id: null,
-  name: null,
-  created_at: null,
-  workflow_id: null,
-  workflow_version_id: null
+  id: nil,
+  name: nil,
+  created_at: nil,
+  workflow_id: nil,
+  workflow_version_id: nil
 )
 ```
 

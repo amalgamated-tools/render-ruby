@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::DeployCommit.new(
-  id: null,
-  message: null,
-  created_at: null
+  id: nil,
+  message: nil,
+  created_at: nil
 )
 ```
 

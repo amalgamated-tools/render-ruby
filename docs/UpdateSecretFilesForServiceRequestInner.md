@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateSecretFilesForServiceRequestInner.new(
-  name: null,
-  content: null
+  name: nil,
+  content: nil
 )
 ```
 

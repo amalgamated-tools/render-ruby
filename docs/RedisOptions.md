@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::RedisOptions.new(
-  maxmemory_policy: null,
-  persistence_mode: null
+  maxmemory_policy: nil,
+  persistence_mode: nil
 )
 ```
 

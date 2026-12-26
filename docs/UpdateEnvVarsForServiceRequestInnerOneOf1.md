@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateEnvVarsForServiceRequestInnerOneOf1.new(
-  key: null,
-  generate_value: null
+  key: nil,
+  generate_value: nil
 )
 ```
 

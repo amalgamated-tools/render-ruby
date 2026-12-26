@@ -27,22 +27,22 @@
 require 'render_api'
 
 instance = RenderAPI::PostgresPOSTInput.new(
-  database_name: null,
-  database_user: null,
-  datadog_api_key: null,
-  datadog_site: US1,
-  name: null,
-  enable_high_availability: null,
-  environment_id: null,
-  owner_id: null,
-  plan: null,
-  disk_size_gb: null,
-  enable_disk_autoscaling: null,
-  connection_pool: null,
-  region: null,
-  ip_allow_list: null,
-  read_replicas: null,
-  version: null
+  database_name: nil,
+  database_user: nil,
+  datadog_api_key: nil,
+  datadog_site: 'US1',
+  name: nil,
+  enable_high_availability: nil,
+  environment_id: nil,
+  owner_id: nil,
+  plan: nil,
+  disk_size_gb: nil,
+  enable_disk_autoscaling: nil,
+  connection_pool: nil,
+  region: nil,
+  ip_allow_list: nil,
+  read_replicas: nil,
+  version: nil
 )
 ```
 

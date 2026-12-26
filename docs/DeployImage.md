@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::DeployImage.new(
-  ref: null,
-  sha: null,
-  registry_credential: null
+  ref: nil,
+  sha: nil,
+  registry_credential: nil
 )
 ```
 

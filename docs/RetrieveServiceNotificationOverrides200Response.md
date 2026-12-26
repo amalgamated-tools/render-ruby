@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::RetrieveServiceNotificationOverrides200Response.new(
-  service_id: null,
-  preview_notifications_enabled: null,
-  notifications_to_send: null
+  service_id: nil,
+  preview_notifications_enabled: nil,
+  notifications_to_send: nil
 )
 ```
 

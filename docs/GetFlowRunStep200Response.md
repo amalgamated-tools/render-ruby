@@ -24,19 +24,19 @@
 require 'render_api'
 
 instance = RenderAPI::GetFlowRunStep200Response.new(
-  failed_attempts: null,
-  seq: null,
-  step_key: null,
-  name: null,
-  type: null,
-  status: null,
-  started_at: null,
-  completed_at: null,
-  wake_at: null,
-  child_task_run_id: trn-d0hp8fs9c44c73a6f1qg,
-  input: null,
-  result: null,
-  error: null
+  failed_attempts: nil,
+  seq: nil,
+  step_key: nil,
+  name: nil,
+  type: nil,
+  status: nil,
+  started_at: nil,
+  completed_at: nil,
+  wake_at: nil,
+  child_task_run_id: 'trn-d0hp8fs9c44c73a6f1qg',
+  input: nil,
+  result: nil,
+  error: nil
 )
 ```
 

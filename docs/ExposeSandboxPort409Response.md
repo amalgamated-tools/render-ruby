@@ -15,12 +15,6 @@
 ```ruby
 require 'render_api'
 
-instance = RenderAPI::ExposeSandboxPort409Response.new(
-  message: null,
-  code: null,
-  limit: null,
-  usage: null,
-  id: null
-)
+RenderAPI::ExposeSandboxPort409Response.build(data)
 ```
 

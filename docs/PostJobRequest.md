@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::PostJobRequest.new(
-  start_command: null,
-  plan_id: null
+  start_command: nil,
+  plan_id: nil
 )
 ```
 

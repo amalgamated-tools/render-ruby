@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::CreateCustomDomainRequest.new(
-  name: null
+  name: nil
 )
 ```
 

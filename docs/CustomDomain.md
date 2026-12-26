@@ -19,14 +19,14 @@
 require 'render_api'
 
 instance = RenderAPI::CustomDomain.new(
-  id: null,
-  name: null,
-  domain_type: null,
-  public_suffix: null,
-  redirect_for_name: null,
-  verification_status: null,
-  created_at: null,
-  server: null
+  id: nil,
+  name: nil,
+  domain_type: nil,
+  public_suffix: nil,
+  redirect_for_name: nil,
+  verification_status: nil,
+  created_at: nil,
+  server: nil
 )
 ```
 

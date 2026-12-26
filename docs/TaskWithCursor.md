@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::TaskWithCursor.new(
-  task: null,
-  cursor: null
+  task: nil,
+  cursor: nil
 )
 ```
 

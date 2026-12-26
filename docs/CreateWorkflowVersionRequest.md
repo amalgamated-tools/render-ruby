@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::CreateWorkflowVersionRequest.new(
-  workflow_id: null,
-  commit: null
+  workflow_id: nil,
+  commit: nil
 )
 ```
 

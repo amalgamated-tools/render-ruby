@@ -19,14 +19,14 @@
 require 'render_api'
 
 instance = RenderAPI::KeyValuePOSTInput.new(
-  name: null,
-  owner_id: null,
-  plan: null,
-  region: null,
-  environment_id: null,
-  maxmemory_policy: null,
-  persistence_mode: null,
-  ip_allow_list: null
+  name: nil,
+  owner_id: nil,
+  plan: nil,
+  region: nil,
+  environment_id: nil,
+  maxmemory_policy: nil,
+  persistence_mode: nil,
+  ip_allow_list: nil
 )
 ```
 
