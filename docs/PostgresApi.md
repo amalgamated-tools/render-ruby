@@ -166,7 +166,7 @@ nil (empty response body)
 
 ## create_postgres_user
 
-> create_postgres_user(postgres_id, create_postgres_user_request)
+> Object create_postgres_user(postgres_id, create_postgres_user_request)
 
 Create PostgreSQL User
 
@@ -189,7 +189,8 @@ create_postgres_user_request = RenderAPI::CreatePostgresUserRequest.new({usernam
 
 begin
   # Create PostgreSQL User
-  api_instance.create_postgres_user(postgres_id, create_postgres_user_request)
+  result = api_instance.create_postgres_user(postgres_id, create_postgres_user_request)
+  p result
 rescue RenderAPI::ApiError => e
   puts "Error when calling PostgresApi->create_postgres_user: #{e}"
 end
@@ -197,9 +198,9 @@ end
 
 #### Using the create_postgres_user_with_http_info variant
 
-This returns an Array which contains the response data (`nil` in this case), status code and headers.
+This returns an Array which contains the response data, status code and headers.
 
-> <Array(nil, Integer, Hash)> create_postgres_user_with_http_info(postgres_id, create_postgres_user_request)
+> <Array(Object, Integer, Hash)> create_postgres_user_with_http_info(postgres_id, create_postgres_user_request)
 
 ```ruby
 begin
@@ -207,7 +208,7 @@ begin
   data, status_code, headers = api_instance.create_postgres_user_with_http_info(postgres_id, create_postgres_user_request)
   p status_code # => 2xx
   p headers # => { ... }
-  p data # => nil
+  p data # => Object
 rescue RenderAPI::ApiError => e
   puts "Error when calling PostgresApi->create_postgres_user_with_http_info: #{e}"
 end
@@ -222,7 +223,7 @@ end
 
 ### Return type
 
-nil (empty response body)
+**Object**
 
 ### Authorization
 

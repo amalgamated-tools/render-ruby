@@ -751,7 +751,7 @@ end
 
 Update environment
 
-Update the details of the environment with the provided ID.
+Update the details of the environment with the provided ID.  Enabling environment protection or network isolation requires Pro or higher (Professional or higher on legacy pricing). Requests that fail this plan check return `403`. 
 
 ### Examples
 

@@ -12,7 +12,7 @@
 | **image** | [**ListBuildSources200ResponseInnerBuildSourceImage**](ListBuildSources200ResponseInnerBuildSourceImage.md) |  | [optional] |
 | **created_at** | **Time** |  |  |
 | **updated_at** | **Time** |  |  |
-| **service_links** | [**Array&lt;ListBuildSources200ResponseInnerBuildSourceServiceLinksInner&gt;**](ListBuildSources200ResponseInnerBuildSourceServiceLinksInner.md) | Services currently linked to this build source. |  |
+| **service_links** | [**Array&lt;ListBuildSources200ResponseInnerBuildSourceServiceLinksInner&gt;**](ListBuildSources200ResponseInnerBuildSourceServiceLinksInner.md) | Services currently linked to this build source, leaving out PR previews. |  |
 
 ## Example
 
