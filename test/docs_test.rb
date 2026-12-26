@@ -33,4 +33,12 @@ class DocsTest < Minitest::Test
     end
     assert_empty errors
   end
+
+  # The oneOf and anyOf pages call `build(data)` with a placeholder, so they can't be run.
+  def test_every_build_example_calls_a_real_method
+    builds = EXAMPLES.filter_map { |page, code| [page, $1, $2] if code =~ /^RenderAPI::(\w+)\.(\w+)\(data\)$/ }
+    refute_empty builds
+    errors = builds.reject { |_, model, method| RenderAPI.const_get(model).respond_to?(method) }
+    assert_empty errors
+  end
 end
