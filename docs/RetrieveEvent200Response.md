@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::RetrieveEvent200Response.new(
-  id: evt-cph1rs3idesc73a2b2mg,
-  timestamp: null,
-  service_id: null,
-  type: null,
-  details: null
+  id: 'evt-cph1rs3idesc73a2b2mg',
+  timestamp: nil,
+  service_id: nil,
+  type: nil,
+  details: nil
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::ServiceWithCursor.new(
-  service: null,
-  cursor: null
+  service: nil,
+  cursor: nil
 )
 ```
 

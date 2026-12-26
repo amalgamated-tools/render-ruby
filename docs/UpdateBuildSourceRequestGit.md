@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateBuildSourceRequestGit.new(
-  branch: null,
-  build_command: null,
-  build_filter: null,
-  docker_context: null,
-  dockerfile_path: null,
-  runtime: null,
-  registry_credential_id: null,
-  region: null,
-  repo_url: null,
-  root_dir: null
+  branch: nil,
+  build_command: nil,
+  build_filter: nil,
+  docker_context: nil,
+  dockerfile_path: nil,
+  runtime: nil,
+  registry_credential_id: nil,
+  region: nil,
+  repo_url: nil,
+  root_dir: nil
 )
 ```
 

@@ -10,6 +10,6 @@
 ```ruby
 require 'render_api'
 
-instance = RenderAPI::CreateSandboxSnapshot202ResponsePlan.new()
+RenderAPI::CreateSandboxSnapshot202ResponsePlan.build(data)
 ```
 

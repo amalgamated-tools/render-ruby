@@ -32,27 +32,27 @@
 require 'render_api'
 
 instance = RenderAPI::WebServiceDetails.new(
-  autoscaling: null,
-  cache: null,
-  disk: null,
-  env: null,
-  env_specific_details: null,
-  health_check_path: null,
-  ip_allow_list: null,
-  maintenance_mode: null,
-  num_instances: null,
-  open_ports: null,
-  parent_server: null,
-  plan: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  region: null,
-  runtime: null,
-  ssh_address: null,
-  url: null,
-  build_plan: null,
-  max_shutdown_delay_seconds: null,
-  render_subdomain_policy: null
+  autoscaling: nil,
+  cache: nil,
+  disk: nil,
+  env: nil,
+  env_specific_details: nil,
+  health_check_path: nil,
+  ip_allow_list: nil,
+  maintenance_mode: nil,
+  num_instances: nil,
+  open_ports: nil,
+  parent_server: nil,
+  plan: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  region: nil,
+  runtime: nil,
+  ssh_address: nil,
+  url: nil,
+  build_plan: nil,
+  max_shutdown_delay_seconds: nil,
+  render_subdomain_policy: nil
 )
 ```
 

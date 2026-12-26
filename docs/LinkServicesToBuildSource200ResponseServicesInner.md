@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::LinkServicesToBuildSource200ResponseServicesInner.new(
-  service_id: null,
-  status: null,
-  deploy_id: null,
-  deploy_skipped_reason: null,
-  error: null
+  service_id: nil,
+  status: nil,
+  deploy_id: nil,
+  deploy_skipped_reason: nil,
+  error: nil
 )
 ```
 

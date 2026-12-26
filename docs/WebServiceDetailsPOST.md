@@ -28,23 +28,23 @@
 require 'render_api'
 
 instance = RenderAPI::WebServiceDetailsPOST.new(
-  build_source_id: null,
-  autoscaling: null,
-  disk: null,
-  env: null,
-  runtime: null,
-  env_specific_details: null,
-  health_check_path: null,
-  maintenance_mode: null,
-  num_instances: null,
-  plan: null,
-  pre_deploy_command: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  region: null,
-  max_shutdown_delay_seconds: null,
-  render_subdomain_policy: null,
-  ip_allow_list: null
+  build_source_id: nil,
+  autoscaling: nil,
+  disk: nil,
+  env: nil,
+  runtime: nil,
+  env_specific_details: nil,
+  health_check_path: nil,
+  maintenance_mode: nil,
+  num_instances: nil,
+  plan: nil,
+  pre_deploy_command: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  region: nil,
+  max_shutdown_delay_seconds: nil,
+  render_subdomain_policy: nil,
+  ip_allow_list: nil
 )
 ```
 

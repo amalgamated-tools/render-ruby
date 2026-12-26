@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::DockerDetails.new(
-  docker_command: null,
-  docker_context: null,
-  dockerfile_path: null,
-  pre_deploy_command: null,
-  registry_credential: null
+  docker_command: nil,
+  docker_context: nil,
+  dockerfile_path: nil,
+  pre_deploy_command: nil,
+  registry_credential: nil
 )
 ```
 

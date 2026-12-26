@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::RedisConnectionInfo.new(
-  internal_connection_string: null,
-  external_connection_string: null,
-  redis_cli_command: null
+  internal_connection_string: nil,
+  external_connection_string: nil,
+  redis_cli_command: nil
 )
 ```
 

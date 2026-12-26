@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::DiskWithCursor.new(
-  disk: null,
-  cursor: null
+  disk: nil,
+  cursor: nil
 )
 ```
 

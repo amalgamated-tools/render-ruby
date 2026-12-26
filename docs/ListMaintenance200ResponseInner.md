@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::ListMaintenance200ResponseInner.new(
-  id: mrn-cph1rs3idesc73a2b2mg,
-  type: null,
-  scheduled_at: null,
-  pending_maintenance_by: null,
-  state: null,
-  resource_id: null
+  id: 'mrn-cph1rs3idesc73a2b2mg',
+  type: nil,
+  scheduled_at: nil,
+  pending_maintenance_by: nil,
+  state: nil,
+  resource_id: nil
 )
 ```
 

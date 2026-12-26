@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::DedicatedIPPOST.new(
-  name: null,
-  description: null,
-  owner_id: null,
-  region: null,
-  environment_ids: null
+  name: nil,
+  description: nil,
+  owner_id: nil,
+  region: nil,
+  environment_ids: nil
 )
 ```
 

@@ -20,15 +20,15 @@
 require 'render_api'
 
 instance = RenderAPI::CreateBuildSourceRequest.new(
-  owner_id: null,
-  name: null,
-  project_id: null,
-  git: null,
-  image: null,
-  service_ids: null,
-  env_vars: null,
-  secret_files: null,
-  env_group_ids: null
+  owner_id: nil,
+  name: nil,
+  project_id: nil,
+  git: nil,
+  image: nil,
+  service_ids: nil,
+  env_vars: nil,
+  secret_files: nil,
+  env_group_ids: nil
 )
 ```
 

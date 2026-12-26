@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::WebServiceDetailsDisk.new(
-  id: dsk-cph1rs3idesc73a2b2mg,
-  name: null,
-  size_gb: null,
-  mount_path: null
+  id: 'dsk-cph1rs3idesc73a2b2mg',
+  name: nil,
+  size_gb: nil,
+  mount_path: nil
 )
 ```
 

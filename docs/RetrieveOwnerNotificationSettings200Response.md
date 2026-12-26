@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::RetrieveOwnerNotificationSettings200Response.new(
-  owner_id: null,
-  slack_enabled: null,
-  email_enabled: null,
-  preview_notifications_enabled: null,
-  notifications_to_send: null
+  owner_id: nil,
+  slack_enabled: nil,
+  email_enabled: nil,
+  preview_notifications_enabled: nil,
+  notifications_to_send: nil
 )
 ```
 

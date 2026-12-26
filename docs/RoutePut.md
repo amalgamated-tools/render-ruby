@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::RoutePut.new(
-  type: null,
-  source: /:bar/foo,
-  destination: /foo/:bar
+  type: nil,
+  source: '/:bar/foo',
+  destination: '/foo/:bar'
 )
 ```
 

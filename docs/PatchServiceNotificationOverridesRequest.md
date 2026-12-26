@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::PatchServiceNotificationOverridesRequest.new(
-  preview_notifications_enabled: null,
-  notifications_to_send: null
+  preview_notifications_enabled: nil,
+  notifications_to_send: nil
 )
 ```
 

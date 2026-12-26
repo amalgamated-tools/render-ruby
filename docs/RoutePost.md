@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::RoutePost.new(
-  type: null,
-  source: /:bar/foo,
-  destination: /foo/:bar,
-  priority: null
+  type: nil,
+  source: '/:bar/foo',
+  destination: '/foo/:bar',
+  priority: nil
 )
 ```
 

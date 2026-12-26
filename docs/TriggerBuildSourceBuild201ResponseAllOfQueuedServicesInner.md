@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::TriggerBuildSourceBuild201ResponseAllOfQueuedServicesInner.new(
-  service_id: null
+  service_id: nil
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::SandboxBuildWithCursor.new(
-  build: null,
-  cursor: null
+  build: nil,
+  cursor: nil
 )
 ```
 

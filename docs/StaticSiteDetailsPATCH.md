@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::StaticSiteDetailsPATCH.new(
-  build_command: null,
-  publish_path: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  render_subdomain_policy: null,
-  ip_allow_list: null
+  build_command: nil,
+  publish_path: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  render_subdomain_policy: nil,
+  ip_allow_list: nil
 )
 ```
 

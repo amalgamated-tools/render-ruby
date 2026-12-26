@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateBlueprintRequest.new(
-  name: null,
-  auto_sync: null,
-  path: render.yaml,
-  branch: null
+  name: nil,
+  auto_sync: nil,
+  path: 'render.yaml',
+  branch: nil
 )
 ```
 

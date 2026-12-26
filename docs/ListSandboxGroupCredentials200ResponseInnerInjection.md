@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ListSandboxGroupCredentials200ResponseInnerInjection.new(
-  type: null,
-  name: null,
-  template: Bearer ${SECRET}
+  type: nil,
+  name: nil,
+  template: 'Bearer ${SECRET}'
 )
 ```
 

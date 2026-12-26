@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::EnvGroupWithCursor.new(
-  env_group: null,
-  cursor: null
+  env_group: nil,
+  cursor: nil
 )
 ```
 

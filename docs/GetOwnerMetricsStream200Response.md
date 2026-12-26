@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::GetOwnerMetricsStream200Response.new(
-  owner_id: null,
-  provider: null,
-  url: null
+  owner_id: nil,
+  provider: nil,
+  url: nil
 )
 ```
 

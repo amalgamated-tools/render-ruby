@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ListFlowRunSteps200Response.new(
-  steps: null,
-  cursor: null,
-  has_more: null
+  steps: nil,
+  cursor: nil,
+  has_more: nil
 )
 ```
 

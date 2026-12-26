@@ -18,13 +18,13 @@
 require 'render_api'
 
 instance = RenderAPI::PrivateServiceDetailsPATCH.new(
-  env_specific_details: null,
-  plan: null,
-  pre_deploy_command: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  runtime: null,
-  max_shutdown_delay_seconds: null
+  env_specific_details: nil,
+  plan: nil,
+  pre_deploy_command: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  runtime: nil,
+  max_shutdown_delay_seconds: nil
 )
 ```
 

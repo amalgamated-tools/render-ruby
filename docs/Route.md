@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::Route.new(
-  id: null,
-  type: null,
-  source: null,
-  destination: null,
-  priority: null
+  id: nil,
+  type: nil,
+  source: nil,
+  destination: nil,
+  priority: nil
 )
 ```
 

@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::CronJobDetailsPATCH.new(
-  env_specific_details: null,
-  plan: null,
-  schedule: null,
-  runtime: null
+  env_specific_details: nil,
+  plan: nil,
+  schedule: nil,
+  runtime: nil
 )
 ```
 

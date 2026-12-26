@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::DockerDetailsPATCH.new(
-  docker_command: null,
-  docker_context: null,
-  dockerfile_path: null,
-  registry_credential_id: null
+  docker_command: nil,
+  docker_context: nil,
+  dockerfile_path: nil,
+  registry_credential_id: nil
 )
 ```
 

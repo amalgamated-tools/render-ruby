@@ -22,17 +22,17 @@
 require 'render_api'
 
 instance = RenderAPI::SandboxWithCursorSandbox.new(
-  id: sbx-1cd4gcph1rs3idesc73a2b2mg,
-  name: null,
-  sandbox_group_id: sbg-cph1rs3idesc73a2b2mg,
-  status: null,
-  plan: null,
-  network_policy: null,
-  region: oregon,
+  id: 'sbx-1cd4gcph1rs3idesc73a2b2mg',
+  name: nil,
+  sandbox_group_id: 'sbg-cph1rs3idesc73a2b2mg',
+  status: nil,
+  plan: nil,
+  network_policy: nil,
+  region: 'oregon',
   timeout_seconds: 86400,
   idle_timeout_seconds: 900,
-  created_at: 2026-04-01T18:30Z,
-  terminated_at: null
+  created_at: Time.parse('2026-04-01T18:30Z'),
+  terminated_at: nil
 )
 ```
 

@@ -20,15 +20,15 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxGroup201Response.new(
-  id: sbg-cph1rs3idesc73a2b2mg,
-  owner_id: tea-cph1rs3idesc73a2b2mg,
-  name: Default,
-  region: oregon,
-  is_default: null,
-  environment_id: null,
-  concurrency_limit: null,
-  created_at: 2026-07-02T18:30Z,
-  updated_at: 2026-07-02T18:30Z
+  id: 'sbg-cph1rs3idesc73a2b2mg',
+  owner_id: 'tea-cph1rs3idesc73a2b2mg',
+  name: 'Default',
+  region: 'oregon',
+  is_default: nil,
+  environment_id: nil,
+  concurrency_limit: nil,
+  created_at: Time.parse('2026-07-02T18:30Z'),
+  updated_at: Time.parse('2026-07-02T18:30Z')
 )
 ```
 

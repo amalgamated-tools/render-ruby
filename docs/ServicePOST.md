@@ -25,20 +25,20 @@
 require 'render_api'
 
 instance = RenderAPI::ServicePOST.new(
-  type: null,
-  name: null,
-  owner_id: null,
-  repo: https://github.com/render-examples/flask-hello-world,
-  auto_deploy: null,
-  auto_deploy_trigger: null,
-  branch: null,
-  image: null,
-  build_filter: null,
-  root_dir: null,
-  env_vars: null,
-  secret_files: null,
-  environment_id: null,
-  service_details: null
+  type: nil,
+  name: nil,
+  owner_id: nil,
+  repo: 'https://github.com/render-examples/flask-hello-world',
+  auto_deploy: nil,
+  auto_deploy_trigger: nil,
+  branch: nil,
+  image: nil,
+  build_filter: nil,
+  root_dir: nil,
+  env_vars: nil,
+  secret_files: nil,
+  environment_id: nil,
+  service_details: nil
 )
 ```
 

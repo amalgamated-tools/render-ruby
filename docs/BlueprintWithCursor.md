@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::BlueprintWithCursor.new(
-  blueprint: null,
-  cursor: null
+  blueprint: nil,
+  cursor: nil
 )
 ```
 

@@ -24,19 +24,19 @@
 require 'render_api'
 
 instance = RenderAPI::KeyValue.new(
-  id: null,
-  created_at: null,
-  updated_at: null,
-  status: null,
-  region: null,
-  plan: null,
-  name: null,
-  owner: null,
-  options: null,
-  ip_allow_list: null,
-  environment_id: null,
-  version: null,
-  dashboard_url: null
+  id: nil,
+  created_at: nil,
+  updated_at: nil,
+  status: nil,
+  region: nil,
+  plan: nil,
+  name: nil,
+  owner: nil,
+  options: nil,
+  ip_allow_list: nil,
+  environment_id: nil,
+  version: nil,
+  dashboard_url: nil
 )
 ```
 

@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxBuild201Response.new(
-  id: sbb-cph1rs3idesc73a2b2mg,
-  sandbox_group_id: sbg-cph1rs3idesc73a2b2mg,
-  name: null,
-  source: null,
-  source_digest: sha256:c19d4a1...,
-  status: null,
-  failure_reason: null,
-  failure_code: image_pull_failed,
-  created_at: null,
-  finished_at: null
+  id: 'sbb-cph1rs3idesc73a2b2mg',
+  sandbox_group_id: 'sbg-cph1rs3idesc73a2b2mg',
+  name: nil,
+  source: nil,
+  source_digest: 'sha256:c19d4a1...',
+  status: nil,
+  failure_reason: nil,
+  failure_code: 'image_pull_failed',
+  created_at: nil,
+  finished_at: nil
 )
 ```
 

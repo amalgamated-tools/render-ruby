@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::EnvVarWithCursor.new(
-  env_var: null,
-  cursor: null
+  env_var: nil,
+  cursor: nil
 )
 ```
 

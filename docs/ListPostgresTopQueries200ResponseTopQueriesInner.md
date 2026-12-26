@@ -30,25 +30,25 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresTopQueries200ResponseTopQueriesInner.new(
-  query_id: null,
-  query: null,
-  calls: null,
-  total_time_ms: null,
-  min_time_ms: null,
-  max_time_ms: null,
-  mean_time_ms: null,
-  stddev_time_ms: null,
-  rows: null,
-  shared_blocks_hit: null,
-  shared_blocks_read: null,
-  shared_blocks_dirtied: null,
-  shared_blocks_written: null,
-  local_blocks_hit: null,
-  local_blocks_read: null,
-  local_blocks_dirtied: null,
-  local_blocks_written: null,
-  temp_blocks_read: null,
-  temp_blocks_written: null
+  query_id: nil,
+  query: nil,
+  calls: nil,
+  total_time_ms: nil,
+  min_time_ms: nil,
+  max_time_ms: nil,
+  mean_time_ms: nil,
+  stddev_time_ms: nil,
+  rows: nil,
+  shared_blocks_hit: nil,
+  shared_blocks_read: nil,
+  shared_blocks_dirtied: nil,
+  shared_blocks_written: nil,
+  local_blocks_hit: nil,
+  local_blocks_read: nil,
+  local_blocks_dirtied: nil,
+  local_blocks_written: nil,
+  temp_blocks_read: nil,
+  temp_blocks_written: nil
 )
 ```
 

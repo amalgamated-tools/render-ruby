@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateOwnerLogStreamRequest.new(
-  endpoint: null,
-  token: null,
-  preview: null
+  endpoint: nil,
+  token: nil,
+  preview: nil
 )
 ```
 

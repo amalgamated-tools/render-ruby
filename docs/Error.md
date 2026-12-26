@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::Error.new(
-  id: null,
-  message: null,
-  code: null
+  id: nil,
+  message: nil,
+  code: nil
 )
 ```
 

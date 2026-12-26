@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::SecretFileWithCursor.new(
-  secret_file: null,
-  cursor: null
+  secret_file: nil,
+  cursor: nil
 )
 ```
 

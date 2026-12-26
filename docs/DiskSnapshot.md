@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::DiskSnapshot.new(
-  created_at: null,
-  snapshot_key: null,
-  instance_id: null
+  created_at: nil,
+  snapshot_key: nil,
+  instance_id: nil
 )
 ```
 

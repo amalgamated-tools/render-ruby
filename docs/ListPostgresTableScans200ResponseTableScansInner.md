@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresTableScans200ResponseTableScansInner.new(
-  database: null,
-  schema: null,
-  table: null,
-  scans: null
+  database: nil,
+  schema: nil,
+  table: nil,
+  scans: nil
 )
 ```
 

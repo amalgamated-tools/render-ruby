@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::HeaderInput.new(
-  path: /static/*,
-  name: Cache-Control,
-  value: public, max-age&#x3D;604800
+  path: '/static/*',
+  name: 'Cache-Control',
+  value: 'public, max-age=604800'
 )
 ```
 

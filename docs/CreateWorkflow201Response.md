@@ -23,18 +23,18 @@
 require 'render_api'
 
 instance = RenderAPI::CreateWorkflow201Response.new(
-  id: null,
-  name: null,
-  owner_id: null,
-  created_at: null,
-  updated_at: null,
-  build_config: null,
-  run_command: null,
-  region: null,
-  environment_id: null,
-  slug: null,
-  auto_deploy_trigger: null,
-  default_version_id: null
+  id: nil,
+  name: nil,
+  owner_id: nil,
+  created_at: nil,
+  updated_at: nil,
+  build_config: nil,
+  run_command: nil,
+  region: nil,
+  environment_id: nil,
+  slug: nil,
+  auto_deploy_trigger: nil,
+  default_version_id: nil
 )
 ```
 

@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::ListBuildsInBuildSource200ResponseInnerBuildImage.new(
-  image_version_id: null,
-  sha: null,
-  ref: null,
-  image_url: null,
-  registry_credential_id: null
+  image_version_id: nil,
+  sha: nil,
+  ref: nil,
+  image_url: nil,
+  registry_credential_id: nil
 )
 ```
 

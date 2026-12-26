@@ -24,19 +24,19 @@
 require 'render_api'
 
 instance = RenderAPI::RetrieveSandboxSnapshot200Response.new(
-  id: snp-cph1rs3idesc73a2b2mg,
-  sandbox_group_id: sbg-cph1rs3idesc73a2b2mg,
-  source_sandbox_id: sbx-1cd4gcph1rs3idesc73a2b2mg,
-  name: gold,
-  kind: null,
-  status: null,
-  plan: null,
-  requested_at: null,
-  captured_at: null,
-  expires_at: null,
-  ttl_seconds: null,
-  size_bytes: null,
-  error: null
+  id: 'snp-cph1rs3idesc73a2b2mg',
+  sandbox_group_id: 'sbg-cph1rs3idesc73a2b2mg',
+  source_sandbox_id: 'sbx-1cd4gcph1rs3idesc73a2b2mg',
+  name: 'gold',
+  kind: nil,
+  status: nil,
+  plan: nil,
+  requested_at: nil,
+  captured_at: nil,
+  expires_at: nil,
+  ttl_seconds: nil,
+  size_bytes: nil,
+  error: nil
 )
 ```
 

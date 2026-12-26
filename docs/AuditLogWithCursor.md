@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::AuditLogWithCursor.new(
-  cursor: null,
-  audit_log: null
+  cursor: nil,
+  audit_log: nil
 )
 ```
 

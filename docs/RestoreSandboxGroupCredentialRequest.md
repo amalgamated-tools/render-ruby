@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::RestoreSandboxGroupCredentialRequest.new(
-  version_id: null
+  version_id: nil
 )
 ```
 

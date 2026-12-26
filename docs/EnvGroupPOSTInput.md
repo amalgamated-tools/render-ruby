@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::EnvGroupPOSTInput.new(
-  name: null,
-  owner_id: null,
-  env_vars: null,
-  secret_files: null,
-  service_ids: null,
-  environment_id: null
+  name: nil,
+  owner_id: nil,
+  env_vars: nil,
+  secret_files: nil,
+  service_ids: nil,
+  environment_id: nil
 )
 ```
 

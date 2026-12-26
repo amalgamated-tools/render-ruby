@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::ConnectSandboxRun201Response.new(
-  execution_id: exe-cph1rs3idesc73a2b2mg,
-  token: null,
-  uri: https://sbx-abc123.oregon.sandbox.onrender.com/runs/stream,
-  method: POST,
-  expires_at: 2026-07-10T12:00Z
+  execution_id: 'exe-cph1rs3idesc73a2b2mg',
+  token: nil,
+  uri: 'https://sbx-abc123.oregon.sandbox.onrender.com/runs/stream',
+  method: 'POST',
+  expires_at: Time.parse('2026-07-10T12:00Z')
 )
 ```
 

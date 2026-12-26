@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::EnvironmentResourcesPOSTInput.new(
-  resource_ids: null
+  resource_ids: nil
 )
 ```
 

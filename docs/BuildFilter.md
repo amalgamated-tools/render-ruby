@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::BuildFilter.new(
-  paths: null,
-  ignored_paths: null
+  paths: nil,
+  ignored_paths: nil
 )
 ```
 

@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::GetFlow200Response.new(
-  id: flw-d0hp8fs9c44c73a6f1qg,
-  name: null,
-  created_at: null,
-  workflow_id: null,
-  workflow_version_id: null
+  id: 'flw-d0hp8fs9c44c73a6f1qg',
+  name: nil,
+  created_at: nil,
+  workflow_id: nil,
+  workflow_version_id: nil
 )
 ```
 

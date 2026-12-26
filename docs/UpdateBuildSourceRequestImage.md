@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateBuildSourceRequestImage.new(
-  image_url: null,
-  registry_credential_id: null
+  image_url: nil,
+  registry_credential_id: nil
 )
 ```
 

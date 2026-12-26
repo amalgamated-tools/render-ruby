@@ -18,13 +18,13 @@
 require 'render_api'
 
 instance = RenderAPI::WebhookEventWithCursorWebhookEvent.new(
-  id: null,
-  event_id: null,
-  event_type: null,
-  sent_at: null,
-  status_code: null,
-  response_body: null,
-  error: null
+  id: nil,
+  event_id: nil,
+  event_type: nil,
+  sent_at: nil,
+  status_code: nil,
+  response_body: nil,
+  error: nil
 )
 ```
 

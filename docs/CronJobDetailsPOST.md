@@ -18,13 +18,13 @@
 require 'render_api'
 
 instance = RenderAPI::CronJobDetailsPOST.new(
-  build_source_id: null,
-  env: null,
-  runtime: null,
-  env_specific_details: null,
-  plan: null,
-  region: null,
-  schedule: null
+  build_source_id: nil,
+  env: nil,
+  runtime: nil,
+  env_specific_details: nil,
+  plan: nil,
+  region: nil,
+  schedule: nil
 )
 ```
 

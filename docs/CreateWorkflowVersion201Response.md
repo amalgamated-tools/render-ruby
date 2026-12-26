@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::CreateWorkflowVersion201Response.new(
-  id: null,
-  workflow_id: null,
-  name: null,
-  commit_id: null,
-  created_at: null,
-  status: null
+  id: nil,
+  workflow_id: nil,
+  name: nil,
+  commit_id: nil,
+  created_at: nil,
+  status: nil
 )
 ```
 

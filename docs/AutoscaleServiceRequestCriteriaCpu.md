@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::AutoscaleServiceRequestCriteriaCpu.new(
-  enabled: null,
-  percentage: null
+  enabled: nil,
+  percentage: nil
 )
 ```
 

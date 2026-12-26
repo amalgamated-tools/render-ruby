@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::MaintenanceMode.new(
-  enabled: null,
-  uri: null
+  enabled: nil,
+  uri: nil
 )
 ```
 

@@ -16,11 +16,11 @@
 require 'render_api'
 
 instance = RenderAPI::ListSandboxGroupCredentials200ResponseInnerVersion.new(
-  id: null,
-  updated_at: null,
-  updated_by: null,
-  fingerprint: null,
-  restored_from_version_id: null
+  id: nil,
+  updated_at: nil,
+  updated_by: nil,
+  fingerprint: nil,
+  restored_from_version_id: nil
 )
 ```
 

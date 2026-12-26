@@ -20,15 +20,15 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateBlueprint200Response.new(
-  id: exs-cph1rs3idesc73a2b2mg,
-  owner_id: null,
-  name: null,
-  status: null,
-  auto_sync: null,
-  repo: null,
-  branch: null,
-  path: render.yaml,
-  last_sync: null
+  id: 'exs-cph1rs3idesc73a2b2mg',
+  owner_id: nil,
+  name: nil,
+  status: nil,
+  auto_sync: nil,
+  repo: nil,
+  branch: nil,
+  path: 'render.yaml',
+  last_sync: nil
 )
 ```
 

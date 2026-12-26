@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::TaskRunWithCursorTaskRun.new(
-  id: null,
-  task_id: null,
-  status: null,
-  started_at: null,
-  completed_at: null,
-  parent_task_run_id: null,
-  parent_task_attempt: null,
-  root_task_run_id: null,
-  retries: null,
-  attempts: null
+  id: nil,
+  task_id: nil,
+  status: nil,
+  started_at: nil,
+  completed_at: nil,
+  parent_task_run_id: nil,
+  parent_task_attempt: nil,
+  root_task_run_id: nil,
+  retries: nil,
+  attempts: nil
 )
 ```
 

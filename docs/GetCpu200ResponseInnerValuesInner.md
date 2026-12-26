@@ -13,7 +13,7 @@
 require 'render_api'
 
 instance = RenderAPI::GetCpu200ResponseInnerValuesInner.new(
-  timestamp: 2021-06-17T08:15:30Z,
+  timestamp: Time.parse('2021-06-17T08:15:30Z'),
   value: 1
 )
 ```

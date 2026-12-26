@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::Deploy.new(
-  id: null,
-  build_id: null,
-  commit: null,
-  image: null,
-  status: null,
-  trigger: null,
-  started_at: null,
-  finished_at: null,
-  created_at: null,
-  updated_at: null
+  id: nil,
+  build_id: nil,
+  commit: nil,
+  image: nil,
+  status: nil,
+  trigger: nil,
+  started_at: nil,
+  finished_at: nil,
+  created_at: nil,
+  updated_at: nil
 )
 ```
 

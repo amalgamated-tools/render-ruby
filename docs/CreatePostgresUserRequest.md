@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::CreatePostgresUserRequest.new(
-  username: null
+  username: nil
 )
 ```
 

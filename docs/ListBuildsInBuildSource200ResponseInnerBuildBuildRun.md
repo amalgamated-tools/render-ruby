@@ -18,13 +18,13 @@
 require 'render_api'
 
 instance = RenderAPI::ListBuildsInBuildSource200ResponseInnerBuildBuildRun.new(
-  id: null,
-  status: null,
-  build_started_at: null,
-  build_finished_at: null,
-  runtime: null,
-  commit_id: null,
-  commit_url: null
+  id: nil,
+  status: nil,
+  build_started_at: nil,
+  build_finished_at: nil,
+  runtime: nil,
+  commit_id: nil,
+  commit_url: nil
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::NotificationOverrideWithCursor.new(
-  override: null,
-  cursor: null
+  override: nil,
+  cursor: nil
 )
 ```
 

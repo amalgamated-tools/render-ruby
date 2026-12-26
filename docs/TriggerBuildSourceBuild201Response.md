@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::TriggerBuildSourceBuild201Response.new(
-  id: null,
-  build_source_id: null,
-  build_run: null,
-  image: null,
-  created_at: null,
-  updated_at: null,
-  assets_deleted_at: null,
-  deploys: null,
-  skipped_services: null,
-  queued_services: null
+  id: nil,
+  build_source_id: nil,
+  build_run: nil,
+  image: nil,
+  created_at: nil,
+  updated_at: nil,
+  assets_deleted_at: nil,
+  deploys: nil,
+  skipped_services: nil,
+  queued_services: nil
 )
 ```
 

@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::OutboundIps.new(
-  type: null,
-  dedicated_ip_id: egs-abc123,
-  ips: null
+  type: nil,
+  dedicated_ip_id: 'egs-abc123',
+  ips: nil
 )
 ```
 

@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::Owner.new(
-  id: null,
-  name: null,
-  email: null,
-  ip_allow_list: null,
-  two_factor_auth_enabled: null,
-  type: null
+  id: nil,
+  name: nil,
+  email: nil,
+  ip_allow_list: nil,
+  two_factor_auth_enabled: nil,
+  type: nil
 )
 ```
 

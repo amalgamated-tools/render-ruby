@@ -7,7 +7,7 @@
 # the spec and the generated Ruby are committed, so an update turns into two reviewable diffs
 # rather than a surprise break.
 #
-# Needs Docker. The generator image tag is pinned in Scripts/GENERATOR_VERSION.
+# Needs Docker and Ruby. The generator image tag is pinned in Scripts/GENERATOR_VERSION.
 #
 # Usage: Scripts/generate-api.sh [release-tag]   (defaults to the pinned tag)
 set -euo pipefail
@@ -37,6 +37,8 @@ if ! docker run --rm --user "$(id -u):$(id -g)" -v "$SPEC:/spec.json:ro" -v "$TM
   echo "error: openapi-generator couldn't generate a Ruby client from openapi-ruby.json" >&2
   exit 1
 fi
+
+ruby "$PKG/Scripts/fix-doc-examples.rb" "$TMP/gem"
 
 # Replace everything generated last time. lib/render_api/setup.rb is hand-written and kept.
 rm -rf "$PKG/docs" "$PKG/lib/render_api/api" "$PKG/lib/render_api/models"

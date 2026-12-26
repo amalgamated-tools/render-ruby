@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::ReadReplicaInput.new(
-  name: null
+  name: nil
 )
 ```
 

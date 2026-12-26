@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateDiskRequest.new(
-  name: null,
-  size_gb: null,
-  mount_path: null
+  name: nil,
+  size_gb: nil,
+  mount_path: nil
 )
 ```
 

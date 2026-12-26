@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::DeliverFlowRunSignalRequest.new(
-  payload: null
+  payload: nil
 )
 ```
 

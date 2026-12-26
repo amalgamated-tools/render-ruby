@@ -18,13 +18,13 @@
 require 'render_api'
 
 instance = RenderAPI::ListSandboxGroupCredentials200ResponseInner.new(
-  id: my-inference-key,
-  domain: api.render.com,
-  version: null,
-  enabled: null,
-  methods: null,
-  paths: null,
-  injection: null
+  id: 'my-inference-key',
+  domain: 'api.render.com',
+  version: nil,
+  enabled: nil,
+  methods: nil,
+  paths: nil,
+  injection: nil
 )
 ```
 

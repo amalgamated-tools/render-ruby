@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::FlowRunWithCursor.new(
-  flow_run: null,
-  cursor: null
+  flow_run: nil,
+  cursor: nil
 )
 ```
 

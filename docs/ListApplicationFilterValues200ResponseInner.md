@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::ListApplicationFilterValues200ResponseInner.new(
-  filter: null,
-  values: null
+  filter: nil,
+  values: nil
 )
 ```
 

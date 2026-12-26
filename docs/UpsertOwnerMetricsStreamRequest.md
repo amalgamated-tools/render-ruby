@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::UpsertOwnerMetricsStreamRequest.new(
-  provider: null,
-  url: null,
-  token: null
+  provider: nil,
+  url: nil,
+  token: nil
 )
 ```
 

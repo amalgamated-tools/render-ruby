@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::EnvironmentPATCHInput.new(
-  name: null,
-  network_isolation_enabled: null,
-  protected_status: null,
-  ip_allow_list: null
+  name: nil,
+  network_isolation_enabled: nil,
+  protected_status: nil,
+  ip_allow_list: nil
 )
 ```
 

@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateWorkspaceMemberRequest.new(
-  role: null
+  role: nil
 )
 ```
 

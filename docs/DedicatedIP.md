@@ -21,16 +21,16 @@
 require 'render_api'
 
 instance = RenderAPI::DedicatedIP.new(
-  id: null,
-  name: null,
-  description: null,
-  owner_id: null,
-  region: null,
-  environment_ids: null,
-  ips: null,
-  status: null,
-  created_at: null,
-  updated_at: null
+  id: nil,
+  name: nil,
+  description: nil,
+  owner_id: nil,
+  region: nil,
+  environment_ids: nil,
+  ips: nil,
+  status: nil,
+  created_at: nil,
+  updated_at: nil
 )
 ```
 

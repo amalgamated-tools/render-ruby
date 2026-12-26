@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::CreateSandboxRequestNetworkPolicy.new(
-  type: null,
-  default: null,
-  rules: null
+  type: nil,
+  default: nil,
+  rules: nil
 )
 ```
 

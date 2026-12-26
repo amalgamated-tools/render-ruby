@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::AuditLog.new(
-  id: aud-123456789,
-  timestamp: 2023-10-01T12:00Z,
-  event: CreateServerEvent,
-  status: success,
-  actor: null,
-  metadata: {&quot;service&quot;:&quot;srv-123456789&quot;,&quot;field&quot;:&quot;env_vars&quot;}
+  id: 'aud-123456789',
+  timestamp: Time.parse('2023-10-01T12:00Z'),
+  event: 'CreateServerEvent',
+  status: 'success',
+  actor: nil,
+  metadata: { 'service' => 'srv-123456789', 'field' => 'env_vars' }
 )
 ```
 

@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::TriggerBuildSourceBuild201ResponseAllOfDeploysInner.new(
-  service_id: null,
-  deploy_id: null
+  service_id: nil,
+  deploy_id: nil
 )
 ```
 

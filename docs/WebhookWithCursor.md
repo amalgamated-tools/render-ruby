@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::WebhookWithCursor.new(
-  webhook: null,
-  cursor: null
+  webhook: nil,
+  cursor: nil
 )
 ```
 

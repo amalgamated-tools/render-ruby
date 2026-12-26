@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::AddDiskRequest.new(
-  name: null,
-  size_gb: null,
-  mount_path: null,
-  service_id: null
+  name: nil,
+  size_gb: nil,
+  mount_path: nil,
+  service_id: nil
 )
 ```
 

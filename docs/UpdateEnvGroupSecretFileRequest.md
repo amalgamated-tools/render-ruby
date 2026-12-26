@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateEnvGroupSecretFileRequest.new(
-  content: null
+  content: nil
 )
 ```
 

@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::Cache.new(
-  profile: null
+  profile: nil
 )
 ```
 

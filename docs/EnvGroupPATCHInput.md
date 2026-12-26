@@ -12,7 +12,7 @@
 require 'render_api'
 
 instance = RenderAPI::EnvGroupPATCHInput.new(
-  name: null
+  name: nil
 )
 ```
 

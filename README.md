@@ -63,10 +63,11 @@ Render's spec doesn't always match what the live API sends. The fixes live in
 publishes it as dated releases shared by every SDK. This repo pins one release in
 `render-openapi.version`. `Scripts/generate-api.sh` downloads that release's `openapi-ruby.json`
 and generates `lib/` and `docs/` from it, with the generator image pinned in
-`Scripts/GENERATOR_VERSION`. The spec and the generated code are both committed, so an update
+`Scripts/GENERATOR_VERSION`. `Scripts/fix-doc-examples.rb` then rewrites the examples in `docs/` as
+valid Ruby. The spec and the generated code are both committed, so an update
 shows up as a reviewable diff. `lib/render_api/setup.rb` is the only hand-written file in `lib/`.
 
-Regenerating needs Docker:
+Regenerating needs Docker and Ruby:
 
 ```sh
 Scripts/generate-api.sh               # pinned release

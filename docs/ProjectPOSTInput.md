@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::ProjectPOSTInput.new(
-  name: null,
-  owner_id: null,
-  environments: null
+  name: nil,
+  owner_id: nil,
+  environments: nil
 )
 ```
 

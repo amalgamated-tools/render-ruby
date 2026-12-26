@@ -20,15 +20,15 @@
 require 'render_api'
 
 instance = RenderAPI::EnvGroup.new(
-  id: null,
-  name: null,
-  owner_id: null,
-  created_at: null,
-  updated_at: null,
-  service_links: null,
-  environment_id: null,
-  env_vars: null,
-  secret_files: null
+  id: nil,
+  name: nil,
+  owner_id: nil,
+  created_at: nil,
+  updated_at: nil,
+  service_links: nil,
+  environment_id: nil,
+  env_vars: nil,
+  secret_files: nil
 )
 ```
 

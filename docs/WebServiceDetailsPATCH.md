@@ -23,18 +23,18 @@
 require 'render_api'
 
 instance = RenderAPI::WebServiceDetailsPATCH.new(
-  env_specific_details: null,
-  health_check_path: null,
-  maintenance_mode: null,
-  plan: null,
-  pre_deploy_command: null,
-  pull_request_previews_enabled: null,
-  previews: null,
-  runtime: null,
-  max_shutdown_delay_seconds: null,
-  render_subdomain_policy: null,
-  ip_allow_list: null,
-  cache: null
+  env_specific_details: nil,
+  health_check_path: nil,
+  maintenance_mode: nil,
+  plan: nil,
+  pre_deploy_command: nil,
+  pull_request_previews_enabled: nil,
+  previews: nil,
+  runtime: nil,
+  max_shutdown_delay_seconds: nil,
+  render_subdomain_policy: nil,
+  ip_allow_list: nil,
+  cache: nil
 )
 ```
 

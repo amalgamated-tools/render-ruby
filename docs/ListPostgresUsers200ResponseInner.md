@@ -15,10 +15,10 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresUsers200ResponseInner.new(
-  username: null,
-  default: null,
-  created_at: null,
-  open_connections: null
+  username: nil,
+  default: nil,
+  created_at: nil,
+  open_connections: nil
 )
 ```
 

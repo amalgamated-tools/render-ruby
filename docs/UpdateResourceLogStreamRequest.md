@@ -14,9 +14,9 @@
 require 'render_api'
 
 instance = RenderAPI::UpdateResourceLogStreamRequest.new(
-  endpoint: null,
-  token: null,
-  setting: null
+  endpoint: nil,
+  token: nil,
+  setting: nil
 )
 ```
 

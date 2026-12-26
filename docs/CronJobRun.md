@@ -17,12 +17,12 @@
 require 'render_api'
 
 instance = RenderAPI::CronJobRun.new(
-  id: null,
-  status: null,
-  started_at: 2021-07-15T07:20:05.777035-07:00,
-  finished_at: 2021-07-15T07:20:05.777035-07:00,
-  triggered_by: null,
-  canceled_by: null
+  id: nil,
+  status: nil,
+  started_at: Time.parse('2021-07-15T07:20:05.777035-07:00'),
+  finished_at: Time.parse('2021-07-15T07:20:05.777035-07:00'),
+  triggered_by: nil,
+  canceled_by: nil
 )
 ```
 

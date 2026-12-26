@@ -24,19 +24,19 @@
 require 'render_api'
 
 instance = RenderAPI::ListPostgresProcesses200ResponseProcessesInner.new(
-  pid: null,
-  database_name: null,
-  username: null,
-  application_name: null,
-  client_addr: null,
-  backend_start: null,
-  query_start: null,
-  state: null,
-  wait_event: null,
-  wait_event_type: null,
-  query: null,
-  duration: null,
-  is_leader: null
+  pid: nil,
+  database_name: nil,
+  username: nil,
+  application_name: nil,
+  client_addr: nil,
+  backend_start: nil,
+  query_start: nil,
+  state: nil,
+  wait_event: nil,
+  wait_event_type: nil,
+  query: nil,
+  duration: nil,
+  is_leader: nil
 )
 ```
 

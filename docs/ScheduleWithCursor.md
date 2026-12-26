@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::ScheduleWithCursor.new(
-  schedule: null,
-  cursor: null
+  schedule: nil,
+  cursor: nil
 )
 ```
 

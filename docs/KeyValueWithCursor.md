@@ -13,8 +13,8 @@
 require 'render_api'
 
 instance = RenderAPI::KeyValueWithCursor.new(
-  key_value: null,
-  cursor: null
+  key_value: nil,
+  cursor: nil
 )
 ```
 
